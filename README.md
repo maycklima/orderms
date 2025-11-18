@@ -62,6 +62,28 @@ O projeto utiliza **spring-boot-starter-amqp** para:
 
 ---
 
+## 📘 Exemplo da mensagem a ser enviada para consumo
+
+```json
+{
+    "requestId": 1001,
+    "codigoPedido": 1001,
+    "codigoCliente":1,
+    "itens": [
+        {
+        "produto": "lápis",
+        "quantidade": 100,
+        "preco": 1.10
+        },
+        {
+        "produto": "caderno",
+        "quantidade": 10,
+        "preco": 1.00
+        }
+        ]
+}
+```
+
 ## 📊 Banco de Dados (MongoDB)
 
 * O Spring Data MongoDB é usado para realizar operações CRUD.
